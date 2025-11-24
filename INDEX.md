@@ -28,8 +28,16 @@ Welcome to the FitCoach gym coach voice agent! This index will help you navigate
    - Implementation details
    - Database structures
 
+### 🎨 UI Design
+4. **[UI_UPDATES.md](./UI_UPDATES.md)** - Visual design changes ⭐ NEW
+   - Complete design system
+   - Color palette and typography
+   - Component-by-component UI updates
+   - Before/after comparisons
+   - Animation and interaction details
+
 ### 📁 Project Structure
-4. **[PROJECT_STRUCTURE.md](./PROJECT_STRUCTURE.md)** - Complete file listing
+5. **[PROJECT_STRUCTURE.md](./PROJECT_STRUCTURE.md)** - Complete file listing
    - Directory tree
    - File descriptions
    - Modification status
@@ -66,12 +74,13 @@ Welcome to the FitCoach gym coach voice agent! This index will help you navigate
 
 ## 📋 Documentation Content Matrix
 
-| Document | Setup | Usage | Technical | Custom |
-|----------|-------|-------|-----------|--------|
-| QUICKSTART.md | ✅✅✅ | ✅✅ | ✅ | ✅ |
-| README.md | ✅ | ✅✅✅ | ✅ | ✅ |
-| CHANGES.md | - | ✅ | ✅✅✅ | ✅✅ |
-| PROJECT_STRUCTURE.md | - | ✅ | ✅✅✅ | ✅✅✅ |
+| Document | Setup | Usage | Technical | Custom | Design |
+|----------|-------|-------|-----------|--------|--------|
+| QUICKSTART.md | ✅✅✅ | ✅✅ | ✅ | ✅ | - |
+| README.md | ✅ | ✅✅✅ | ✅ | ✅ | - |
+| CHANGES.md | - | ✅ | ✅✅✅ | ✅✅ | ✅ |
+| UI_UPDATES.md | - | - | ✅ | ✅✅ | ✅✅✅ |
+| PROJECT_STRUCTURE.md | - | ✅ | ✅✅✅ | ✅✅✅ | ✅ |
 
 Legend: ✅ = Covered, ✅✅ = Detailed, ✅✅✅ = Comprehensive
 
@@ -124,6 +133,13 @@ For teams deploying to production:
 - **Vercel**: QUICKSTART.md → "Deploy to Vercel"
 - **Other Platforms**: QUICKSTART.md → "Option B"
 - **Environment Vars**: QUICKSTART.md → "Step 2"
+
+### UI & Design
+- **Color Palette**: UI_UPDATES.md → "Design System"
+- **Component Updates**: UI_UPDATES.md → "Component Updates"
+- **Animations**: UI_UPDATES.md → "Visual Elements"
+- **Before/After**: UI_UPDATES.md → "Before vs After Comparison"
+- **Branding**: UI_UPDATES.md → "FitCoach Logo/Branding"
 
 ### Troubleshooting
 - **Common Issues**: QUICKSTART.md → "Troubleshooting"
@@ -265,6 +281,18 @@ For teams deploying to production:
 - File statistics
 - Customization guide
 - Development tips
+
+### UI_UPDATES.md (Visual Design) ⭐ NEW
+**Length**: ~500 lines | **Reading Time**: 15-20 minutes
+**Contains**:
+- Complete design system
+- Color palette with hex codes
+- Typography guidelines
+- 8 component-by-component updates
+- Before/after comparisons
+- Animation details
+- Best practices applied
+- Future enhancement ideas
 
 ## ⏱️ Time Estimates
 
